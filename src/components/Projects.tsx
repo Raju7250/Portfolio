@@ -19,102 +19,91 @@ const Projects: React.FC = () => {
   const projects: Project[] = [
     {
       id: 1,
-      title: "Thapar Room Management System",
-      description: "A comprehensive room booking application built for Thapar Institute with real-time availability tracking and automated email confirmations.",
-      technologies: ["React", "Node.js", "Express", "MongoDB", "Socket.io", "Nodemailer"],
-      features: [
-        "Real-time room availability tracking",
-        "Automated email confirmations",
-        "User authentication and authorization",
-        "Admin dashboard for room management",
-        "Booking history and analytics",
-        "Mobile-responsive design"
-      ],
-      githubUrl: "https://github.com/rajukumargupta/thapar-room-management",
-      liveUrl: "https://thapar-rooms.herokuapp.com",
-      category: "personal",
-      image: "/api/placeholder/400/250"
-    },
-    {
-      id: 2,
-      title: "Virtual Eye - Accessibility App",
-      description: "Flutter mobile application designed for visually impaired users featuring text scanning, object detection, navigation assistance, and Alan AI integration.",
-      technologies: ["Flutter", "Dart", "Alan AI", "OpenCV", "Firebase", "TensorFlow Lite"],
-      features: [
-        "OCR text scanning and reading",
-        "Object detection and recognition",
-        "Voice-guided navigation",
-        "Alan AI voice assistant integration",
-        "Offline functionality",
-        "Accessibility-first design"
-      ],
-      githubUrl: "https://github.com/rajukumargupta/virtual-eye",
-      category: "personal",
-      image: "/api/placeholder/400/250"
-    },
-    {
-      id: 3,
       title: "AI Chatbot Integration Platform",
-      description: "Enterprise-level AI chatbot solution developed for MAQ Software clients, featuring natural language processing and seamless integration capabilities.",
-      technologies: ["React", "TypeScript", "OpenAI API", "Node.js", "Azure", "Power BI"],
+      description: "Enterprise-level AI chatbot solution developed for MAQ Software clients, featuring OpenAI integration with intent classification and seamless data/API connectivity.",
+      technologies: ["React", "TypeScript", "OpenAI API", "Linux VM (via SSH)"],
       features: [
-        "Natural language processing",
-        "Multi-platform integration",
-        "Analytics and reporting",
-        "Custom training data support",
-        "Real-time conversation handling",
-        "Enterprise security compliance"
+        "Independently managed frontend, backend, API creation, and deployment.",
+        "Built and integrated a custom AI chatbot interface.",
+        "Implemented intent recognition to process user input.",
+        "Enabled dynamic API triggering for contextual data and insights.",
+        "Delivered MPN recommendations based on user selections."
       ],
       category: "client",
       image: "/api/placeholder/400/250"
     },
     {
-      id: 4,
+      id: 2,
       title: "Power BI Custom Embedding Solution",
-      description: "Custom Power BI embedding framework that enables seamless integration of interactive dashboards into client applications with advanced customization options.",
-      technologies: ["React", "Power BI API", "Azure AD", "TypeScript", "REST APIs"],
+      description: "Custom Power BI embedding framework developed using React and TypeScript to integrate and customize interactive dashboards within client applications, enhancing user experience with advanced features and seamless connectivity.",
+      technologies: ["React", "Power BI API", "TypeScript", "REST APIs"],
       features: [
-        "Seamless dashboard embedding",
-        "Custom authentication flow",
-        "Interactive report filtering",
-        "White-label customization",
-        "Multi-tenant architecture",
+        "Seamless Power BI report embedding",
+        "Interactive filtering and guided report navigation",
+        "Custom authentication and access control",
         "Performance optimization"
       ],
       category: "client",
       image: "/api/placeholder/400/250"
     },
     {
-      id: 5,
-      title: "PepsiCo Training Module Platform",
-      description: "Interactive training platform developed for PepsiCo featuring multimedia content delivery, progress tracking, and comprehensive assessment tools.",
-      technologies: ["React", "Node.js", "MongoDB", "Video.js", "Chart.js", "AWS S3"],
+      id: 3,
+      title: "Training Module Platform",
+      description: "Constructed a user-friendly training section component using React and TypeScript, ensuring cross-device compatibility that decreased user support inquiries by 40% and fostered a seamless educational experience.",
+      technologies: ["React", "TypeScript","JavaScript", "CSS"],
       features: [
         "Interactive video-based training",
         "Progress tracking and analytics",
-        "Assessment and certification system",
         "Multi-language support",
-        "Offline content download",
         "Admin dashboard and reporting"
       ],
       category: "client",
       image: "/api/placeholder/400/250"
     },
     {
-      id: 6,
+      id: 4,
       title: "RESTful API & Call Log System",
-      description: "Robust backend system developed at Sifars for call management and logging with comprehensive API endpoints and real-time monitoring capabilities.",
+      description: "Developed and maintained secure, scalable RESTful APIs for seamless frontend–backend communication, including user authentication, role-based access control, and profile management. Designed and implemented a call log and attachment tracking system that improved reporting accuracy by 50%, ensuring data-driven and user-centric features.",
       technologies: ["Node.js", "Express", "PostgreSQL", "Redis", "Socket.io", "JWT"],
       features: [
         "RESTful API architecture",
-        "Real-time call logging",
+        "User authentication and role-based access control",
         "Advanced filtering and search",
-        "Performance monitoring",
-        "Data analytics and reporting",
-        "Scalable microservices design"
+        "Real-time call logging and attachment tracking",
+        "Data-driven reporting with improved accuracy"
       ],
-      githubUrl: "https://github.com/rajukumargupta/call-log-system",
       category: "client",
+      image: "/api/placeholder/400/250"
+    },
+    {
+      id: 5,
+      title: "Thapar Room Management System",
+      description: "A comprehensive room booking application built for Thapar Institute with real-time availability tracking and automated email confirmations.",
+      technologies: ["HTML","CSS","JavaScript", "Node.js", "MongoDB"],
+      features: [
+        "Real-time room availability tracking",
+        "User authentication and authorization",
+        "Admin dashboard for room management",
+        "Booking history and analytics",
+      ],
+      githubUrl: "https://github.com/Raju7250/TRMS",
+      // liveUrl: "",
+      category: "personal",
+      image: "/api/placeholder/400/250"
+    },
+    {
+      id: 6,
+      title: "Virtual Eye - Accessibility App",
+      description: "Flutter mobile application designed for visually impaired users featuring text scanning, object detection, navigation assistance, and Alan AI integration.",
+      technologies: ["Flutter", "Dart", "Alan AI", "Firebase", "TensorFlow Lite"],
+      features: [
+        "OCR text scanning and reading",
+        "Object detection and recognition",
+        "Voice-guided navigation",
+        "Alan AI voice assistant integration",
+      ],
+      githubUrl: "https://github.com/Raju7250/Capstone-2k22-CPG180",
+      category: "personal",
       image: "/api/placeholder/400/250"
     }
   ];
@@ -147,8 +136,7 @@ const Projects: React.FC = () => {
         <div className="projects-intro">
           <p>
             A showcase of my technical expertise and problem-solving abilities through 
-            personal projects and professional client work spanning web applications, 
-            mobile apps, and enterprise solutions.
+            personal projects and professional client work spanning web applications, and enterprise solutions.
           </p>
         </div>
         
@@ -181,7 +169,7 @@ const Projects: React.FC = () => {
                 <div className="project-features">
                   <h4>Key Features:</h4>
                   <ul>
-                    {project.features.slice(0, 4).map((feature, idx) => (
+                    {project.features.slice(0, 5).map((feature, idx) => (
                       <li key={idx}>{feature}</li>
                     ))}
                   </ul>

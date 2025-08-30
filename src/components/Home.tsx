@@ -64,16 +64,16 @@ const Home: React.FC = () => {
             
             <div className="hero-stats">
               <div className="stat">
-                <span className="stat-number">2+</span>
-                <span className="stat-label">Years Experience</span>
+                <span className="stat-numbers">2+</span>
+                <span className="stat-labels">Years Experience</span>
               </div>
               <div className="stat">
-                <span className="stat-number">10+</span>
-                <span className="stat-label">Projects Completed</span>
+                <span className="stat-numbers">10+</span>
+                <span className="stat-labels">Projects Completed</span>
               </div>
               <div className="stat">
-                <span className="stat-number">500+</span>
-                <span className="stat-label">Problems Solved</span>
+                <span className="stat-numbers">500+</span>
+                <span className="stat-labels">DSA Problems Solved</span>
               </div>
             </div>
             
@@ -88,7 +88,7 @@ const Home: React.FC = () => {
             
             <div className="hero-social">
               <a 
-                href="https://github.com/rajukumargupta" 
+                href="https://github.com/Raju7250" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 aria-label="GitHub Profile"
@@ -98,7 +98,7 @@ const Home: React.FC = () => {
                 </svg>
               </a>
               <a 
-                href="https://linkedin.com/in/rajukumargupta" 
+                href="https://linkedin.com/in/raju7250" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 aria-label="LinkedIn Profile"

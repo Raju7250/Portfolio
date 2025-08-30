@@ -51,8 +51,8 @@ const Header: React.FC = () => {
           
           <div className="nav-actions">
             <a 
-              href="/resume.pdf" 
-              className="btn btn-outline resume-btn"
+              href="https://drive.google.com/file/d/1h_sFD1H12CpD_65gOzoApJxqiVgsFUln/view?usp=drivesdk" 
+              className="btn resume-btn"
               target="_blank"
               rel="noopener noreferrer"
             >

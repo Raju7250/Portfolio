@@ -1,9 +1,12 @@
 import React, { useState, useEffect, useRef } from 'react';
+import emailjs from '@emailjs/browser';
+import { emailConfig } from '../config/emailConfig';
 import './Contact.css';
 
 interface FormData {
   name: string;
   email: string;
+  phone: string;
   subject: string;
   message: string;
 }
@@ -13,6 +16,7 @@ const Contact: React.FC = () => {
   const [formData, setFormData] = useState<FormData>({
     name: '',
     email: '',
+    phone: '',
     subject: '',
     message: ''
   });
@@ -51,15 +55,38 @@ const Contact: React.FC = () => {
     setIsSubmitting(true);
     
     try {
-      // Simulate form submission
-      await new Promise(resolve => setTimeout(resolve, 2000));
+      // EmailJS configuration
+      const { serviceId, templateId, publicKey } = emailConfig;
       
-      // In a real application, you would send the data to your backend
-      console.log('Form submitted:', formData);
+      // Check if EmailJS is configured
+      if (serviceId === 'YOUR_SERVICE_ID' || templateId === 'YOUR_TEMPLATE_ID' || publicKey === 'YOUR_PUBLIC_KEY') {
+        console.warn('EmailJS not configured. Please set up your EmailJS credentials in src/config/emailConfig.ts');
+        // For now, just log the form data
+        console.log('Form submission (EmailJS not configured):', formData);
+        setSubmitStatus('success');
+        setFormData({ name: '', email: '', phone: '', subject: '', message: '' });
+        return;
+      }
       
+      // Prepare email parameters
+      const emailParams = {
+        from_name: formData.name,
+        from_email: formData.email,
+        phone: formData.phone || 'Not provided',
+        subject: formData.subject,
+        message: formData.message,
+        to_email: 'rajugupta6423@gmail.com',
+        reply_to: formData.email,
+      };
+      
+      // Send email using EmailJS
+      await emailjs.send(serviceId, templateId, emailParams, publicKey);
+      
+      console.log('Email sent successfully:', formData);
       setSubmitStatus('success');
-      setFormData({ name: '', email: '', subject: '', message: '' });
+      setFormData({ name: '', email: '', phone: '', subject: '', message: '' });
     } catch (error) {
+      console.error('Failed to send email:', error);
       setSubmitStatus('error');
     } finally {
       setIsSubmitting(false);
@@ -78,22 +105,22 @@ const Contact: React.FC = () => {
     {
       icon: '💼',
       title: 'LinkedIn',
-      value: 'linkedin.com/in/rajukumargupta',
-      link: 'https://linkedin.com/in/rajukumargupta',
+      value: 'linkedin.com/in/raju7250',
+      link: 'https://linkedin.com/in/raju7250',
       description: 'Connect with me professionally'
     },
     {
       icon: '💻',
       title: 'GitHub',
-      value: 'github.com/rajukumargupta',
-      link: 'https://github.com/rajukumargupta',
+      value: 'github.com/Raju7250',
+      link: 'https://github.com/Raju7250',
       description: 'Check out my code and projects'
     },
     {
       icon: '📱',
       title: 'Phone',
-      value: '+91 98765 43210',
-      link: 'tel:+919876543210',
+      value: '+91 7542940546',
+      link: 'tel:+917542940546',
       description: 'Call me for immediate assistance'
     }
   ];
@@ -159,10 +186,9 @@ const Contact: React.FC = () => {
           <div className="contact-form-container">
             <form className="contact-form" onSubmit={handleSubmit}>
               <h3>Send a Message</h3>
-              
               <div className="form-row">
                 <div className="form-group">
-                  <label htmlFor="name">Your Name</label>
+                  <label htmlFor="name">Your Name <span style={{color: '#ff4757'}}>*</span></label>
                   <input
                     type="text"
                     id="name"
@@ -175,7 +201,7 @@ const Contact: React.FC = () => {
                 </div>
                 
                 <div className="form-group">
-                  <label htmlFor="email">Email Address</label>
+                  <label htmlFor="email">Email Address <span style={{color: '#ff4757'}}>*</span></label>
                   <input
                     type="email"
                     id="email"
@@ -188,21 +214,35 @@ const Contact: React.FC = () => {
                 </div>
               </div>
               
-              <div className="form-group">
-                <label htmlFor="subject">Subject</label>
-                <input
-                  type="text"
-                  id="subject"
-                  name="subject"
-                  value={formData.subject}
-                  onChange={handleInputChange}
-                  required
-                  placeholder="Let's discuss your project"
-                />
+              <div className="form-row">
+                <div className="form-group">
+                  <label htmlFor="phone">Phone Number <span style={{color: '#888', fontSize: '0.9em'}}>(Optional)</span></label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    value={formData.phone}
+                    onChange={handleInputChange}
+                    placeholder="+1 (555) 123-4567"
+                  />
+                </div>
+                
+                <div className="form-group">
+                  <label htmlFor="subject">Subject <span style={{color: '#ff4757'}}>*</span></label>
+                  <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    value={formData.subject}
+                    onChange={handleInputChange}
+                    required
+                    placeholder="Opportunity / Project Discussion"
+                  />
+                </div>
               </div>
               
               <div className="form-group">
-                <label htmlFor="message">Message</label>
+                <label htmlFor="message">Message <span style={{color: '#ff4757'}}>*</span></label>
                 <textarea
                   id="message"
                   name="message"

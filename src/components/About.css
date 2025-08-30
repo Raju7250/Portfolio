@@ -165,17 +165,18 @@
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 2rem;
-  padding: 3rem 0;
+  padding-top: 3rem;
   border-top: 1px solid #e6e9ff;
 }
 
 .stat-item {
   text-align: center;
   padding: 1.5rem;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #a855f7 100%);
   border-radius: 12px;
-  color: white;
+  color: #ffffff;
   transition: transform 0.3s ease;
+  box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
 }
 
 .stat-item:hover {
@@ -188,12 +189,16 @@
   font-weight: 700;
   line-height: 1;
   margin-bottom: 0.5rem;
+  color: #ffffff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
 }
 
 .stat-label {
   font-size: 0.9rem;
   font-weight: 500;
-  opacity: 0.9;
+  color: #ffffff;
+  opacity: 0.95;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
 }
 
 /* Mobile Styles */

@@ -48,7 +48,7 @@ const About: React.FC = () => {
               <p>
                 Currently, I work at <strong>MAQ Software</strong>, where I've had the opportunity to work on 
                 cutting-edge projects including AI chatbot integration, Power BI custom embedding solutions, 
-                and comprehensive training modules for major clients like <strong>PepsiCo</strong>. My experience 
+                and comprehensive training modules. My experience 
                 also includes developing robust RESTful APIs and call log systems during my time at <strong>Sifars</strong>.
               </p>
               
@@ -67,24 +67,77 @@ const About: React.FC = () => {
               <h4>Professional Experience</h4>
               <div className="experience-item">
                 <h5>MAQ Software</h5>
-                <span className="role">Software Engineer</span>
-                <ul>
-                  <li>AI chatbot integration and optimization</li>
-                  <li>Power BI custom embedding solutions</li>
-                  <li>Training module development for PepsiCo</li>
-                  <li>Full-stack application development</li>
-                </ul>
+                <span className="role">Software Engineer 1</span>
+                <div className="achievements">
+                  <div className="achievement-item">
+                    <h6>Full-Stack Development & Deployment</h6>
+                    <ul>
+                      <li>Led end-to-end development (frontend, backend, APIs, deployment) of client projects.</li>
+                      <li>Delivered production-ready solutions under strict deadlines for critical business demos.</li>
+                    </ul>
+                  </div>
+                  <div className="achievement-item">
+                    <h6>AI Chatbot Integration & Optimization</h6>
+                    <ul>
+                      <li>Built a custom AI chatbot interface that processes user queries, extracts intent, and dynamically triggers APIs.</li>
+                      <li>Enhanced contextual data delivery and improved user engagement through personalized recommendations.</li>
+                    </ul>
+                  </div>
+                  
+                  <div className="achievement-item">
+                    <h6>Power BI Embedding & Customization</h6>
+                    <ul>
+                      <li>Developed React + TypeScript solutions to embed and customize Power BI reports within web apps.</li>
+                      <li>Added interactive features that improved user experience and presentation readiness.</li>
+                    </ul>
+                  </div>
+                  
+                  <div className="achievement-item">
+                    <h6>Training Module Development (PepsiCo)</h6>
+                    <ul>
+                      <li>Designed a responsive training section in React + TypeScript.</li>
+                      <li>Reduced user support queries by 40% and ensured seamless multi-device learning.</li>
+                    </ul>
+                  </div>
+                </div>
               </div>
               
               <div className="experience-item">
                 <h5>Sifars</h5>
-                <span className="role">Software Developer</span>
-                <ul>
-                  <li>RESTful API development and optimization</li>
-                  <li>Call log system implementation</li>
-                  <li>Database design and management</li>
-                  <li>Backend system architecture</li>
-                </ul>
+                <span className="role">Associate Software Developer</span>
+                <div className="achievements">
+                  <div className="achievement-item">
+                    <h6>RESTful API Development & Optimization</h6>
+                    <ul>
+                      <li>Built secure, scalable APIs with authentication, role-based access, and profile management.</li>
+                      <li>Ensured seamless frontend–backend communication in Agile delivery cycles.</li>
+                    </ul>
+                  </div>
+                  
+                  <div className="achievement-item">
+                    <h6>Call Log & Tracking System</h6>
+                    <ul>
+                      <li>Implemented a logging and attachment tracking system that improved reporting accuracy.</li>
+                      <li>Focused on reliability and user-centric data workflows.</li>
+                    </ul>
+                  </div>
+                  
+                  <div className="achievement-item">
+                    <h6>Database Design & Management</h6>
+                    <ul>
+                      <li>Designed normalized schemas and optimized queries to support high-volume applications.</li>
+                      <li>Applied indexing and performance tuning for faster data retrieval.</li>
+                    </ul>
+                  </div>
+                  
+                  <div className="achievement-item">
+                    <h6>Backend System Architecture</h6>
+                    <ul>
+                      <li>Developed modular and maintainable backend architecture for scalable deployments.</li>
+                      <li>Ensured security, efficiency, and integration readiness with third-party services.</li>
+                    </ul>
+                  </div>
+                </div>
               </div>
             </div>
             
@@ -127,7 +180,7 @@ const About: React.FC = () => {
           </div>
           <div className="stat-item">
             <span className="stat-number">500+</span>
-            <span className="stat-label">Problems Solved</span>
+            <span className="stat-label">DSA Problems Solved</span>
           </div>
           <div className="stat-item">
             <span className="stat-number">100%</span>

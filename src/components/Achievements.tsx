@@ -25,10 +25,10 @@ const Achievements: React.FC = () => {
       details: [
         "Competed against thousands of developers nationwide",
         "Solved complex algorithmic problems under time pressure",
-        "Demonstrated exceptional problem-solving skills",
         "Recognized for innovative coding solutions"
       ],
-      date: "2023"
+      date: "2023",
+      link: "https://assets.codingninjas.com/iicc_certificate_68060389cc8569c25dfae5fe36c3535187c37c.pdf"
     },
     {
       id: 2,
@@ -39,10 +39,9 @@ const Achievements: React.FC = () => {
       details: [
         "Consistently high performance in monthly contests",
         "Strong grasp of advanced algorithms and data structures",
-        "Top 5% performer in the competitive programming community",
         "Regular participation in long and short contests"
       ],
-      link: "https://codechef.com/users/rajugupta6423"
+      link: "https://www.codechef.com/users/raju_gupta2"
     },
     {
       id: 3,
@@ -54,21 +53,20 @@ const Achievements: React.FC = () => {
         "5-star rating in Problem Solving domain",
         "5-star rating in Algorithms",
         "Exceptional performance in data structures challenges",
-        "Consistent high scores across multiple skill assessments"
       ],
-      link: "https://hackerrank.com/rajugupta6423"
+      link: "https://www.hackerrank.com/profile/rgupta_be19"
     },
     {
       id: 4,
       title: "500+ Coding Problems Solved",
-      description: "Successfully solved over 500 coding problems across various platforms, showcasing strong algorithmic thinking.",
+      description: "Successfully solved over 500+ coding problems across various platforms, showcasing strong algorithmic thinking.",
       category: "competitive",
       icon: "💻",
       details: [
-        "LeetCode: 200+ problems solved",
-        "CodeChef: 150+ problems solved",
-        "HackerRank: 100+ problems solved",
-        "GeeksforGeeks: 50+ problems solved",
+        // "LeetCode: 200+ problems solved",
+        // "CodeChef: 150+ problems solved",
+        // "HackerRank: 100+ problems solved",
+        // "GeeksforGeeks: 50+ problems solved",
         "Consistent daily problem-solving practice"
       ]
     },
@@ -92,7 +90,6 @@ const Achievements: React.FC = () => {
       category: "recognition",
       icon: "👨‍💼",
       details: [
-        "Led a team of 3 developers on Thapar Room Management System",
         "Mentored 2 junior developers on React best practices",
         "Implemented code review processes improving code quality by 40%",
         "Established development workflows and CI/CD pipelines"
@@ -130,7 +127,7 @@ const Achievements: React.FC = () => {
     competitive: { title: "Competitive Programming", color: "#ff6b6b", bgColor: "#ffe0e0" },
     certification: { title: "Certifications", color: "#4ecdc4", bgColor: "#e0f7f5" },
     recognition: { title: "Professional Recognition", color: "#45b7d1", bgColor: "#e0f4fd" },
-    contribution: { title: "Community Contributions", color: "#96ceb4", bgColor: "#e8f5f0" }
+    // contribution: { title: "Community Contributions", color: "#96ceb4", bgColor: "#e8f5f0" }
   };
 
   useEffect(() => {
@@ -170,7 +167,7 @@ const Achievements: React.FC = () => {
           </p>
         </div>
         
-        <div className="achievements-stats">
+        {/* <div className="achievements-stats">
           <div className="stat">
             <span className="stat-number">235</span>
             <span className="stat-label">All India Rank</span>
@@ -185,9 +182,9 @@ const Achievements: React.FC = () => {
           </div>
           <div className="stat">
             <span className="stat-number">500+</span>
-            <span className="stat-label">Problems Solved</span>
+            <span className="stat-label">DSA Problems Solved</span>
           </div>
-        </div>
+        </div> */}
         
         <div className="achievements-content">
           {Object.entries(categoryInfo).map(([categoryKey, categoryData]) => {
@@ -252,7 +249,9 @@ const Achievements: React.FC = () => {
                             className="btn btn-outline"
                             style={{ borderColor: categoryData.color, color: categoryData.color }}
                           >
-                            View Profile
+                            {achievement.title === "AIR 235 - Innovate India Coding Championship"
+                              ? "View Certificate"
+                              : "View Profile"}
                             <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
                               <path d="M14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3m-2 16H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2v7z"/>
                             </svg>

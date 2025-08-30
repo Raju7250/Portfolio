@@ -37,7 +37,7 @@ A modern, responsive portfolio website built with React, TypeScript, and custom 
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/rajukumargupta/portfolio.git
+git clone https://github.com/Raju7250/Portfolio.git
 cd portfolio
 ```
 
@@ -109,8 +109,8 @@ This project is open source and available under the [MIT License](LICENSE).
 ## 📞 Contact
 
 - **Email**: rajugupta6423@gmail.com
-- **LinkedIn**: [linkedin.com/in/rajukumargupta](https://linkedin.com/in/rajukumargupta)
-- **GitHub**: [github.com/rajukumargupta](https://github.com/rajukumargupta)
+- **LinkedIn**: [linkedin.com/in/raju7250](https://linkedin.com/in/raju7250)
+- **GitHub**: [github.com/Raju7250](https://github.com/Raju7250)
 
 ---
 

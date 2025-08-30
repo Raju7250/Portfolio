@@ -13,38 +13,31 @@ const Skills: React.FC = () => {
 
   const skills: Skill[] = [
     // Frontend
-    { name: 'React', level: 90, category: 'frontend', icon: '⚛️' },
-    { name: 'TypeScript', level: 85, category: 'frontend', icon: '🔷' },
-    { name: 'JavaScript', level: 90, category: 'frontend', icon: '🟨' },
-    { name: 'HTML5', level: 95, category: 'frontend', icon: '🌐' },
-    { name: 'CSS3', level: 90, category: 'frontend', icon: '🎨' },
-    { name: 'Responsive Design', level: 88, category: 'frontend', icon: '📱' },
+    { name: 'React', level: 80, category: 'frontend', icon: '⚛️' },
+    { name: 'TypeScript', level: 80, category: 'frontend', icon: '🔷' },
+    { name: 'JavaScript', level: 80, category: 'frontend', icon: '🟨' },
+    { name: 'HTML5', level: 80, category: 'frontend', icon: '🌐' },
+    { name: 'CSS3', level: 80, category: 'frontend', icon: '🎨' },
+    { name: 'Responsive Design', level: 70, category: 'frontend', icon: '📱' },
     
     // Backend
-    { name: 'Node.js', level: 85, category: 'backend', icon: '🟢' },
-    { name: 'Express.js', level: 80, category: 'backend', icon: '🚀' },
-    { name: 'REST APIs', level: 88, category: 'backend', icon: '🔗' },
-    { name: 'GraphQL', level: 70, category: 'backend', icon: '📊' },
+    { name: 'Node.js', level: 70, category: 'backend', icon: '🟢' },
+    { name: 'Express.js', level: 70, category: 'backend', icon: '🚀' },
+    { name: 'REST APIs', level: 85, category: 'backend', icon: '🔗' },
     
     // Database
-    { name: 'MongoDB', level: 82, category: 'database', icon: '🍃' },
-    { name: 'PostgreSQL', level: 75, category: 'database', icon: '🐘' },
-    { name: 'Redis', level: 70, category: 'database', icon: '🔴' },
+    { name: 'MongoDB', level: 70, category: 'database', icon: '🍃' },
     
     // Tools & Technologies
-    { name: 'Git', level: 90, category: 'tools', icon: '📝' },
-    { name: 'Linux', level: 80, category: 'tools', icon: '🐧' },
-    { name: 'Docker', level: 75, category: 'tools', icon: '🐳' },
-    { name: 'AWS', level: 70, category: 'tools', icon: '☁️' },
-    { name: 'Power BI', level: 85, category: 'tools', icon: '📈' },
-    { name: 'OpenAI API', level: 80, category: 'tools', icon: '🤖' },
+    { name: 'Git', level: 85, category: 'tools', icon: '📝' },
+    { name: 'Linux', level: 70, category: 'tools', icon: '🐧' },
+    { name: 'Power BI', level: 75, category: 'tools', icon: '📈' },
     
     // Concepts
-    { name: 'Data Structures', level: 88, category: 'concepts', icon: '🔧' },
-    { name: 'Algorithms', level: 85, category: 'concepts', icon: '🧮' },
+    { name: 'Data Structures', level: 80, category: 'concepts', icon: '🔧' },
+    { name: 'Algorithms', level: 80, category: 'concepts', icon: '🧮' },
     { name: 'Operating Systems', level: 80, category: 'concepts', icon: '💻' },
-    { name: 'DBMS', level: 82, category: 'concepts', icon: '🗄️' },
-    { name: 'System Design', level: 75, category: 'concepts', icon: '🏗️' }
+    { name: 'DBMS', level: 80, category: 'concepts', icon: '🗄️' },
   ];
 
   const skillCategories = {
@@ -98,27 +91,6 @@ const Skills: React.FC = () => {
           </p>
         </div>
         
-        <div className="skills-overview">
-          <div className="overview-stats">
-            <div className="overview-stat">
-              <span className="stat-number">8+</span>
-              <span className="stat-label">Frontend Technologies</span>
-            </div>
-            <div className="overview-stat">
-              <span className="stat-number">6+</span>
-              <span className="stat-label">Backend Technologies</span>
-            </div>
-            <div className="overview-stat">
-              <span className="stat-number">10+</span>
-              <span className="stat-label">Tools & Platforms</span>
-            </div>
-            <div className="overview-stat">
-              <span className="stat-number">500+</span>
-              <span className="stat-label">Problems Solved</span>
-            </div>
-          </div>
-        </div>
-        
         <div className="skills-content">
           {Object.entries(skillCategories).map(([categoryKey, categoryInfo]) => (
             <div key={categoryKey} className="skill-category">
@@ -159,7 +131,7 @@ const Skills: React.FC = () => {
           ))}
         </div>
         
-        <div className="skills-footer">
+        {/* <div className="skills-footer">
           <div className="learning-mindset">
             <h3>Continuous Learning</h3>
             <p>
@@ -176,7 +148,7 @@ const Skills: React.FC = () => {
               <span className="learning-tag">Mobile Development</span>
             </div>
           </div>
-        </div>
+        </div> */}
       </div>
     </section>
   );

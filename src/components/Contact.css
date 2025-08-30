@@ -204,10 +204,9 @@
 .form-group input,
 .form-group textarea {
   width: 100%;
-  padding: 0.75rem 1rem;
+  padding: 0.75rem;
   border: 2px solid #e6e9ff;
   border-radius: 8px;
-  font-size: 1rem;
   font-family: inherit;
   transition: all 0.3s ease;
   background: white;

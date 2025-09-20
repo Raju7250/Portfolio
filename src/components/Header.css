@@ -93,7 +93,6 @@
   background: none;
   border: none;
   cursor: pointer;
-  padding: 5px;
   width: 30px;
   height: 24px;
   position: relative;
@@ -158,9 +157,6 @@
     color: #333;
   }
   
-  .resume-btn {
-    display: none;
-  }
 }
 
 @media (max-width: 480px) {
